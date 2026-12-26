@@ -1,0 +1,10 @@
+*.iso
+*.iso.sha256
+.chroot/
+.binary/
+.cache/
+build.log
+config/binary
+config/chroot
+config/bootstrap
+config/common
